@@ -1,0 +1,5 @@
+{
+  "name": "HSSI Indexer",
+  "description": "A web app that automates back-of-the-book index generation from documents using a hybrid semantic-structural algorithm powered by Gemini. Upload a file, generate a draft index, and use the interactive editor to refine the results.",
+  "requestFramePermissions": []
+}
